@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Barlow";
+    src: url();
+}
+
+@font-face {
+    font-family: "Fraunces";
+    src: url();
+}
+
+@theme{
+    --color-Dark-Cyan: #0E8784;
+    --color-Dark-Grey-Blue: #333D4B;
+    --color-Pale-Orange: #FDD6BA;
+    --color-Light-Cream: #FEFCF7;
+    --color-Grey: #83888F;
+
+    --font-Barlow: "Barlow";
+    --font-Fraunces: "Fraunces";
+
+    --color-main-btn-bg: #0E8784;
+    --color-btn-hover: #66D2CF;
+    
+    --color-selection-bg-default: #F4F1EB;
+    --color-selection-bg-hover: #FDD6BA;
+    --color-selection-bg-active: #0E8784;
+}
