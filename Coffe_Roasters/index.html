@@ -10,10 +10,10 @@
 </head>
 
 <body>
-  <header class="flex items-center justify-between py-8 px-6 lg:py-11 lg:px-28.25">
+  <header class="flex items-center justify-between py-8 px-6 md:px-9.75 md:py-10 lg:py-[43.56px] lg:px-20">
     <img src="./images/header-logo-mob.svg" alt="logo">
 
-    <nav class="hidden md:flex">
+    <nav class="hidden sm:flex">
       <ul class="flex items-center gap-8.25">
         <li>
           <a href="" class="text-Grey text-[12px] font-bold">HOME</a>
@@ -27,19 +27,31 @@
       </ul>
     </nav>
 
-    <img src="./images/burger.svg" alt="burger" class="md:hidden">
+    <img src="./images/burger.svg" alt="burger" class="sm:hidden">
   </header>
 
   <main>
     <!-- section1 -->
-    <section>
-      <div
-        class="m-auto flex h-125 w-81.75 flex-col items-center justify-center rounded-lg bg-[url(./images/section1-mob-img.jpg)] bg-contain px-6 text-center 
-        md:w-172.25 md:items-start md:bg-[url(./images/section1-tablet-img.png)] md:px-14.5 md:py-26 md:text-left
-        xl:h-150 xl:w-full xl:max-w-7xl xl:bg-[url(./images/section1-1024px-img.png)] xl:px-21">
+     <section class="m-auto h-125 w-81.75 rounded-lg bg-[url(./images/section1-mob-img.jpg)] bg-contain bg-no-repeat min-[320px]:w-75 max-[375px]:w-125">
+      <div>
+        
+      </div>
+     </section>
+  </main>
+</body>
+
+</html>
+
+    <!-- <section class="lg:px-12.5">
+      <div class="m-auto flex h-125 w-81.75 flex-col items-center justify-center rounded-lg bg-[url(./images/section1-mob-img.jpg)] bg-contain px-6 text-center 
+            md:items-start md:bg-[url(./images/section1-tablet-img.png)] md:px-14.5 md:py-26 md:text-left md:bg-no-repeat md:w-175.5 md:rounded-r-lg
+            lg:w-200 lg:m-auto lg:h-125 lg:bg-center lg:bg-cover
+            xl:h-150 xl:w-full xl:max-w-7xl xl:bg-[url(./images/section1-1024px-img.png)] xl:px-21">
         <div class="md:w-99.5">
-          <h1 class="mb-6 text-Light-Cream font-Fraunces font-black text-[40px] leading-10 md:text-[48px]">Great coffee made simple.</h1>
-          <p class="text-Light-Cream leading-6.25 font-normal text-[15px] mb-9.75 md:mb-10">Start your mornings with the world’s best
+          <h1 class="mb-6 text-Light-Cream font-Fraunces font-black text-[40px] leading-10 md:text-[48px]">Great coffee made
+            simple.</h1>
+          <p class="text-Light-Cream leading-6.25 font-normal text-[15px] mb-9.75 md:mb-10">Start your mornings with the
+            world’s best
             coffees. Try our expertly curated artisan
             coffees from our best roasters delivered directly to your door, at your schedule.</p>
           <button
@@ -47,8 +59,4 @@
             your plan</button>
         </div>
       </div>
-    </section>
-  </main>
-</body>
-
-</html>
+    </section> -->
