@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 
-<body>
+<body class="scroll-smooth">
   <header class="flex items-center justify-between py-8 px-6 md:px-9.75 md:py-10 lg:py-[43.56px] lg:px-20">
     <img src="./images/header-logo-mob.svg" alt="header-logo-mob" class="md:hidden">
     <img src="./images/header-logo-main.svg" alt="header-logo-main" class="hidden md:block">
@@ -17,13 +17,13 @@
     <nav class="hidden sm:flex">
       <ul class="flex items-center gap-8.25">
         <li>
-          <a href="" class="text-Grey text-[12px] font-bold">HOME</a>
+          <a href="#" class="text-Grey text-[12px] font-bold">HOME</a>
         </li>
         <li>
-          <a href="" class="text-Grey text-[12px] font-bold">ABOUT US</a>
+          <a href="./pages/about.html" class="text-Grey text-[12px] font-bold">ABOUT US</a>
         </li>
         <li>
-          <a href="" class="text-Grey text-[12px] font-bold">Create your plan</a>
+          <a href="./pages/subscribe.html" class="text-Grey text-[12px] font-bold">Create your plan</a>
         </li>
       </ul>
     </nav>
@@ -54,10 +54,161 @@
     </section>
 
     <!-- section2 -->
-    <section class="py-30 px-11.5 flex items-center text-center m-auto">
-      <h1>OUR COLLECTION</h1>
+    <section class="pt-30 px-11.5 flex flex-col items-center m-auto md:px-10">
+      <h1 class="font-Fraunces font-black text-[#B9B9B9] text-[30px] md:text-7xl tracking-tight drop-shadow-md">OUR
+        COLLECTION</h1>
+
+      <div class="mt-3.25 flex flex-col gap-12 md:px-24.25 md:gap-9 lg:flex lg:flex-row">
+        <article class="text-center md:flex md:flex-row md:text-left lg:flex-col lg:text-center">
+          <img src="./images/section2-img1.png" alt="section2-img1" class="m-auto mb-6">
+
+          <div>
+            <h2 class="mb-4 font-Fraunces text-Dark-Grey-Blue font-black text-[24px]">Gran Espresso</h2>
+            <p class="font-Barlow text-Dark-Grey-Blue font-normal text-[15px]">Light and flavorful blend with cocoa and
+              black pepper for an intense experience</p>
+          </div>
+        </article>
+
+        <article class="text-center md:flex md:flex-row md:text-left  lg:flex-col lg:text-center">
+          <img src="./images/section2-img2.png" alt="section2-img2" class="m-auto mb-6">
+
+          <div>
+            <h2 class="mb-4 font-Fraunces text-Dark-Grey-Blue font-black text-[24px]">Planalto</h2>
+            <p class="font-Barlow text-Dark-Grey-Blue font-normal text-[15px]">Brazilian dark roast with rich and
+              velvety body, and hints of fruits and nuts</p>
+          </div>
+        </article>
+
+        <article class="text-center md:flex md:flex-row md:text-left  lg:flex-col lg:text-center">
+          <img src="./images/section2-img3.png" alt="section2-img3" class="m-auto mb-6">
+
+          <div>
+            <h2 class="mb-4 font-Fraunces text-Dark-Grey-Blue font-black text-[24px]">Piccollo</h2>
+            <p class="font-Barlow text-Dark-Grey-Blue font-normal text-[15px]">Mild and smooth blend featuring notes of
+              toasted almond and dried cherry</p>
+          </div>
+        </article>
+
+        <article class="text-center md:flex md:flex-row md:text-left  lg:flex-col lg:text-center">
+          <img src="./images/section2-img2.png" alt="section2-img2" class="m-auto mb-6">
+
+          <div>
+            <h2 class="mb-4 font-Fraunces text-Dark-Grey-Blue font-black text-[24px]">Danche</h2>
+            <p class="font-Barlow text-Dark-Grey-Blue font-normal text-[15px]">Ethiopian hand-harvested blend densely
+              packed with vibrant fruit notes</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- section3 -->
+    <section class="relative mt-32 px-6 md:px-10 lg:px-20">
+      <div class="bg-[#2C343E] rounded-[10px] py-16 px-6
+              h-225.5 md:h-125 lg:h-112.5 text-center
+              md:px-20 md:pt-16">
+        <h2 class="mb-6 text-Light-Cream text-[28px] font-Fraunces font-black">Why choose us?</h2>
+        <p class="text-Light-Cream text-[15px] font-Barlow font-normal">A large part of our role is choosing which
+          particular coffees will be featured in our range. This means working closely
+          with the best coffee growers to give you a more impactful experience on every level.</p>
+      </div>
+
+      <div class="relative -mt-140 flex flex-col gap-6 px-6 text-center
+              md:grid md:grid-cols-3 md:gap-4
+              md:-mt-60 lg:px-10">
+        <article class="bg-[#0E8784] py-18 px-3 rounded-lg">
+          <img src="./images/section3-icon1.svg" alt="" class="m-auto mb-14">
+          <h1 class="mb-6 text-Light-Cream text-[24px] font-Fraunces font-black">Best quality</h1>
+          <p class="text-Light-Cream text-[15px] font-Barlow font-normal">Discover an endless variety of the world’s
+            best artisan coffee from each of our roasters.</p>
+        </article>
+
+        <article class="bg-[#0E8784] py-18 px-3 rounded-lg">
+          <img src="./images/section3-icon2.svg" alt="" class="m-auto mb-14">
+          <h1 class="mb-6 text-Light-Cream text-[24px] font-Fraunces font-black">Exclusive benefits</h1>
+          <p class="text-Light-Cream text-[15px] font-Barlow font-normal">Special offers and swag when you subscribe,
+            including 30% off your first shipment.</p>
+        </article>
+
+        <article class="bg-[#0E8784] py-18 px-3 rounded-lg">
+          <img src="./images/section3-icon3.svg" alt="" class="m-auto mb-14">
+          <h1 class="mb-6 text-Light-Cream text-[24px] font-Fraunces font-black">Free shipping</h1>
+          <p class="text-Light-Cream text-[15px] font-Barlow font-normal">We cover the cost and coffee is delivered
+            fast. Peak freshness: guaranteed.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- section4 -->
+    <section class="mt-30 mx-6 flex flex-col text-center m-auto md:text-left md:mt-36 md:mx-10 md:w-124.25">
+      <h2 class="font-Fraunces text-Grey text-[24px] font-black">How it works</h2>
+      <img src="./images/section4-tab-icon.svg" alt="" class="hidden md:flex md:mt-10">
+
+      <div class=" mt-20 md:flex md:flex-row md:text-left">
+        <article class="flex flex-col gap-6">
+          <span class="text-[#FDD6BA] text-[72px] font-Fraunces font-black ">01</span>
+          <h2 class="font-Fraunces text-Dark-Grey-Blue text-[28px] font-black">Pick your coffee</h2>
+          <p class="font-Barlow font-normal text-[15px] text-Dark-Grey-Blue">Select from our evolving range of artisan
+            coffees. Our beans are ethically sourced and we pay fair prices for them.
+            There are new coffees in all profiles every month for you to try out.</p>
+        </article>
+
+        <article class="flex flex-col gap-6">
+          <span class="text-[#FDD6BA] text-[72px] font-Fraunces font-black ">02</span>
+          <h2 class="font-Fraunces text-Dark-Grey-Blue text-[28px] font-black">Choose the frequency</h2>
+          <p class="font-Barlow font-normal text-[15px] text-Dark-Grey-Blue">Customize your order frequency, quantity,
+            even your roast style and grind type. Pause, skip or cancel your subscription
+            with no commitment through our online portal.</p>
+        </article>
+
+        <article class="flex flex-col gap-6">
+          <span class="text-[#FDD6BA] text-[72px] font-Fraunces font-black ">03</span>
+          <h2 class="font-Fraunces text-Dark-Grey-Blue text-[28px] font-black">Receive and enjoy!</h2>
+          <p class="font-Barlow font-normal text-[15px] text-Dark-Grey-Blue">We ship your package within 48 hours,
+            freshly roasted. Sit back and enjoy award-winning
+            world-class coffees curated to provide a distinct tasting experience.</p>
+        </article>
+
+        <button
+          class="mt-14 bg-[#0E8784] py-3.75 w-54.25 m-auto text-Light-Cream text-[18px] font-Fraunces font-black rounded-md">Create
+          your plan</button>
+      </div>
     </section>
   </main>
+
+  <footer
+    class="bg-[#2C343E] mt-30 mb-18 mx-6 py-13.5 px-13.75 text-center flex flex-col items-center">
+    <div class="lg:flex lg:items-center lg:justify-center">
+      <img src="./images/footer-logo-mob.svg" alt="" class="mb-[48.44px]">
+
+      <nav>
+        <ul class="flex flex-col gap-6 md:flex md:flex-row">
+          <li>
+            <a href="#">HOME</a>
+          </li>
+          <li>
+            <a href="./pages/about.html">ABOUT US</a>
+          </li>
+          <li>
+            <a href="./pages/subscribe.html">Create your plan</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="mt-[48.56px] flex items-center gap-6">
+        <a href="https://www.facebook.com/" target="_blank">
+          <img src="./images/footer-fb-icon.svg" alt="">
+        </a>
+
+        <a href="https://x.com/!" target="_blank">
+          <img src="./images/footer-twitter-icon.png" alt="">
+        </a>
+
+        <a href="https://www.instagram.com/" target="_blank">
+          <img src="./images/footer-insta-icon.svg" alt="">
+        </a>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>
